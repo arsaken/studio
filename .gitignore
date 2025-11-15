@@ -1,0 +1,20 @@
+# Binaries
+**.o
+**.obj
+**.ppu
+**.exe
+**.dll
+**.lib
+**/bin/
+**/obj/
+
+# Libraries
+**/vendor/
+
+# IDE files and folder
+.vs/
+.vscode/
+**.sln
+**.vcxproj
+**.vcxproj.filters
+**.vcxproj.user
